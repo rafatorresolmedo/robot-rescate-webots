@@ -1,0 +1,4 @@
+[submodule "worlds"]
+	path = worlds
+	url = https://github.com/rafatorresolmedo/robot-rescate-webots-mundos.git
+	branch = main

@@ -1,0 +1,10 @@
+# Compilación de Webots
+build/
+*.o
+*.d
+*.exe
+*.dll
+*.so
+
+# Ficheros de proyecto de Webots (se regeneran solos)
+.*.wbproj
